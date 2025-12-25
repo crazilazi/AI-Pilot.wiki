@@ -5,7 +5,6 @@ Welcome to the AI-Pilot wiki!
 
 AIPilot is a production-ready, enterprise-grade multi-agent AI platform with dynamic AI provider management and Model Context Protocol (MCP) support. Built with React, Redux Observable (RxJS), and TypeScript following clean architecture principles for scalable, maintainable AI agent orchestration.
 
-> **Latest Update (Dec 2025)**: Complete refactor to pure Redux with Redux-Observable, dynamic AI provider configuration, and enterprise-grade architecture pattern.
 
 ## 🚀 Key Features
 
