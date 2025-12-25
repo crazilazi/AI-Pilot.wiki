@@ -50,40 +50,40 @@ AIPilot is a production-ready, enterprise-grade multi-agent AI platform with dyn
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                         PRESENTATION LAYER                        │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────┐  │
-│  │ ChatInterface│  │ AgentManager │  │ AIProviderSettings   │  │
-│  │              │  │              │  │                      │  │
-│  │ - Messages   │  │ - CRUD Ops   │  │ - Provider Config    │  │
-│  │ - Streaming  │  │ - Templates  │  │ - Model Management   │  │
-│  └──────┬───────┘  └──────┬───────┘  └──────────┬───────────┘  │
-└─────────┼──────────────────┼──────────────────────┼──────────────┘
+│                         PRESENTATION LAYER                      │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────┐   │
+│  │ ChatInterface│  │ AgentManager │  │ AIProviderSettings   │   │
+│  │              │  │              │  │                      │   │
+│  │ - Messages   │  │ - CRUD Ops   │  │ - Provider Config    │   │
+│  │ - Streaming  │  │ - Templates  │  │ - Model Management   │   │
+│  └──────┬───────┘  └──────┬───────┘  └──────────┬───────────┘   │
+└─────────┼──────────────────┼──────────────────────┼─────────────
           │                  │                      │
           │  dispatch(action)│                      │
           ▼                  ▼                      ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                      STATE MANAGEMENT LAYER                       │
+│                      STATE MANAGEMENT LAYER                     │
 │  ┌─────────────────────────────────────────────────────────┐    │
 │  │                    REDUX STORE                          │    │
-│  │  ┌─────────────┐  ┌──────────────┐  ┌───────────────┐  │    │
-│  │  │ agents      │  │ aiProviders  │  │ mcpServers    │  │    │
-│  │  │ - list      │  │ - providers  │  │ - connections │  │    │
-│  │  │ - active    │  │ - active     │  │ - tools       │  │    │
-│  │  └─────────────┘  └──────────────┘  └───────────────┘  │    │
+│  │  ┌─────────────┐  ┌──────────────┐  ┌───────────────┐   │    │
+│  │  │ agents      │  │ aiProviders  │  │ mcpServers    │   │    │
+│  │  │ - list      │  │ - providers  │  │ - connections │   │    │
+│  │  │ - active    │  │ - active     │  │ - tools       │   │    │
+│  │  └─────────────┘  └──────────────┘  └───────────────┘   │    │
 │  └─────────────────────────────────────────────────────────┘    │
-│                                                                   │
-│  ACTION TYPES → ACTIONS → DISPATCHERS                            │
-│         ↓           ↓            ↓                                │
+│                                                                 │
+│  ACTION TYPES → ACTIONS → DISPATCHERS                           │
+│         ↓           ↓            ↓                              │
 │  ┌──────────────────────────────────────────┐                   │
-│  │           REDUX OBSERVABLE EPICS          │                   │
+│  │           REDUX OBSERVABLE EPICS         │                   │
 │  │  ┌────────────┐  ┌────────────────────┐  │                   │
 │  │  │ agentEpics │  │ aiProvidersEpics   │  │                   │
 │  │  │ - sendMsg  │  │ - fetch/CRUD       │  │                   │
 │  │  │ - streaming│  │ - setActive        │  │                   │
 │  │  └─────┬──────┘  └──────┬─────────────┘  │                   │
-│  └────────┼─────────────────┼────────────────┘                   │
-│           │                 │                                     │
-└───────────┼─────────────────┼─────────────────────────────────────┘
+│  └────────┼────────────────┼─────────────── ┘                   │
+│           │                 │                                   │
+└───────────┼─────────────────┼───────────────────────────────────┘
             │                 │
             ▼                 ▼
 ┌─────────────────────────────────────────────────────────────────┐
