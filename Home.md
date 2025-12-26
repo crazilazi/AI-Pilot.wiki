@@ -88,4 +88,4 @@ This project is for educational and internal use. See repository for license det
 
 ---
 
-**Need Help?** Check [[Troubleshooting]] or review [[Core-Concepts]]
+**Need Help?** Check [[troubleshooting]] or review [[Core-Concepts]]
