@@ -29,9 +29,9 @@ AIPilot is a **browser-based multi-agent AI platform** built with React, TypeScr
 
 ### Architecture
 - **[[Overview]]** - High-level architecture
-- **[[Architecture/Message-Flow]]** - How messages flow through the system
-- **[[Architecture/Tool-Calling]]** - MCP tool execution flow
-- **[[State-Management/State-Management]]** - Redux Observable patterns
+- **[[Message-Flow]]** - How messages flow through the system
+- **[[Tool-Calling]]** - MCP tool execution flow
+- **[[State-Management]]** - Redux Observable patterns
 
 ### Features
 - **[[Agents]]** - Creating and managing AI agents
