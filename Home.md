@@ -36,13 +36,13 @@ AIPilot is a **browser-based multi-agent AI platform** built with React, TypeScr
 ### Features
 - **[[agents]]** - Creating and managing AI agents
 - **[[AI-Providers]]** - Configuring AI provider endpoints
-- **[[MCP]]** - Model Context Protocol integration
+- **[[mcp]]** - Model Context Protocol integration
 - **[[storage]]** - Data storage and migration
 
 ### Advanced
-- **[[Deployment]]** - Production deployment guide
-- **[[Security]]** - Security considerations
-- **[[Troubleshooting]]** - Common issues and solutions
+- **[[deployment]]** - Production deployment guide
+- **[[security]]** - Security considerations
+- **[[troubleshooting]]** - Common issues and solutions
 
 ## 🎯 Quick Start
 
